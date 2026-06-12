@@ -1,12 +1,16 @@
 <%# app/views/products/index.html.erb %>
 <h1>Product#index</h1>
 
+<h1>Products</h1>
+
 <div id="products">
   <% @products.each do |product| %>
     <div>
-      <p>*<%= product.title %></p>
-      <p>*<%= product.price %></p>
-      <p>*<%= product.stock_quantity %></p>
+      <a href="/product/<%= product.id %>">
+        <p>*<%= product.title %></p>
+        <p>-<%= product.price %></p>
+        <p>-<%= product.stock_quantity %></p>
+      </a>
     </div>
   <% end %>
 </div>
