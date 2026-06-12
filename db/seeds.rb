@@ -7,3 +7,11 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+for a in 1...677 do
+  product = Product.new
+  product.title = Faker::Name.name
+  product.price = Faker::Commerce.price
+  product.stock_quantity = Faker::Number.number(digits: 3)
+  product.save
+end
